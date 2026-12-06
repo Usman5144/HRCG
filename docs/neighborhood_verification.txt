@@ -1,0 +1,35 @@
+==============================================================================
+HRCG-S NEIGHBORHOOD VERIFICATION — FINAL PAPER SCOPE
+==============================================================================
+Calibration rows              : 10,000
+Evaluation rows               : 4,200
+Datasets                      : Reddit, XSum
+Generators                    : 7
+Dataset-generator conditions  : 14
+rho                           : 0.25
+k                             : 100
+------------------------------------------------------------------------------
+Complete-window rows          : 3,837
+Complete-window percentage    : 91.357143%
+Rounded manuscript percentage : 91.4%
+
+Fallback rows                 : 363
+Fallback percentage           : 8.642857%
+Rounded manuscript percentage : 8.6%
+
+Average final support         : 666.927381
+Rounded manuscript average    : 666.9
+Median final support          : 537.0
+Minimum final support         : 100
+Maximum final support         : 4,557
+------------------------------------------------------------------------------
+Minimum raw window count      : 0
+Maximum raw window count      : 4,557
+==============================================================================
+
+Manuscript-aligned statement:
+Across the 4,200 evaluation texts, 3,837 texts (91.4%) use all calibration
+examples within the initial relative-length window, while 363 texts (8.6%)
+activate the nearest-length fallback. The final neighborhood contains 666.9
+human calibration examples on average, with a median of 537, a minimum of
+100, and a maximum of 4,557 examples.

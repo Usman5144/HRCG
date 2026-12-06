@@ -1,0 +1,12 @@
+HRCG calibration/evaluation leakage audit — final paper scope
+======================================================================
+Evaluation rows               : 4,200
+Unique evaluation hashes      : 3,140
+Calibration rows              : 10,000
+Unique calibration hashes     : 10,000
+Exact hash overlap            : 0
+Status                        : PASS
+
+The number of unique evaluation hashes is smaller than the number of
+condition-level rows because some human records recur across generator-specific
+conditions. No evaluation hash occurs in the human-null calibration table.

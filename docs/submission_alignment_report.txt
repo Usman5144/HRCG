@@ -1,0 +1,32 @@
+AAAI-27 HRCG CODE/DATA SUBMISSION ALIGNMENT REPORT
+======================================================================
+Status: PASS after corrections
+
+Corrected scope
+---------------
+Datasets: Reddit, XSum
+Generators: 7
+Conditions: 14
+Evaluation rows: 4,200
+Calibration rows: 10,000
+
+Corrections applied
+-------------------
+1. Removed gpt-4o and kimi-k2 from all packaged evaluation/result files.
+2. Recomputed overall, dataset, and generator macro-averages over 14 conditions.
+3. Corrected neighborhood verification from the stale 5,400-row audit to the
+   final 4,200-row values reported in the manuscript.
+4. Updated the verifier defaults from 5,400/word_count to 4,200/length.
+5. Added paper-facing component, order-pair, and length-quantile CSV files.
+6. Added a one-command reproduction/validation script.
+7. Added explicit final-scope defaults and commands to the README/scripts.
+8. Verified that no absolute user paths or author-identifying strings occur in
+   the uncompressed text/code/config files.
+
+Important manuscript construction note
+--------------------------------------
+The packaged hashes show 445 unique Reddit human texts and 595 unique XSum
+human texts among 2,100 condition-level human rows. Thus, human records recur
+across some generator-specific conditions, but the seven conditions do not all
+use one identical set of 150 human texts. Appendix A.1 should describe this
+accurately.

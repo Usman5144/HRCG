@@ -1,0 +1,22 @@
+{
+  "repository": "usman514/HRCG-UMBC-KenLM",
+  "visibility": "private",
+  "models": [
+    {
+      "order": 2,
+      "filename": "umbc_2gram.binary",
+      "bytes": 4040397172,
+      "sha256": "b6dcd26d3dcf6bbc12b5e3b06f1dd8a4f103a940a831a33c929da9632f94a876",
+      "revision": "8984382433775abf416420a8ce1f999fc3dc402a",
+      "status": "uploaded_checksum_verified"
+    },
+    {
+      "order": 3,
+      "status": "pending_recovery"
+    },
+    {
+      "order": 4,
+      "status": "pending_recovery"
+    }
+  ]
+}

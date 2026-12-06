@@ -1,0 +1,10 @@
+HRCG human-record audit — final paper scope
+====================================================================
+dataset  human_condition_rows  unique_human_hashes  ai_condition_rows  unique_ai_hashes
+ reddit                  1050                  445               1050              1050
+   xsum                  1050                  595               1050              1050
+
+The 2,100 human entries are condition-level rows. The packaged hashes show
+445 unique Reddit human texts and 595 unique XSum human texts. Therefore,
+human records recur across some generator-specific conditions, but the
+seven conditions do not all use one identical set of 150 human texts.

@@ -1,0 +1,31 @@
+{
+  "paper_method_raw": "HRCG",
+  "paper_method_standardized": "HRCG-S",
+  "datasets": [
+    "reddit",
+    "xsum"
+  ],
+  "generators": [
+    "claude-3-haiku",
+    "deepseek-v3",
+    "gemini-2.5-pro",
+    "gpt-3.5-turbo",
+    "gpt-4",
+    "gpt-4-turbo",
+    "qwen3-235b-a22b"
+  ],
+  "num_datasets": 2,
+  "num_generators": 7,
+  "num_conditions": 14,
+  "rows_per_condition": 300,
+  "human_rows_per_condition": 150,
+  "ai_rows_per_condition": 150,
+  "evaluation_rows": 4200,
+  "rel_length_window_rho": 0.25,
+  "fallback_neighbors_k": 100,
+  "scale_mode": "iqr_std",
+  "calibration_rows": 10000,
+  "parameter_selection_domain": "Writing",
+  "matches_final_selected_configuration": true,
+  "score_orientation": "higher=AI globally; no condition-specific reversal"
+}
