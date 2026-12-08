@@ -16,7 +16,11 @@
     },
     {
       "order": 4,
-      "status": "pending_recovery"
+      "status": "uploaded_checksum_verified",
+      "filename": "umbc_4gram.binary",
+      "bytes": 25764376059,
+      "sha256": "7e504019608e58d4f44dbc07a53acf489d4555aaf092205c833ace21732cd245",
+      "revision": "56181f9923a07d291227248d8573a4291197817d"
     }
   ]
 }

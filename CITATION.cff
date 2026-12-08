@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "Please cite our AAAI 2027 paper if you use this software."
+title: "HRCG: Human-Reference Cross-Order Gain"
+type: software
+repository-code: "https://github.com/Usman5144/HRCG"
+authors:
+  - given-names: "Usman"
+    family-names: "Ahmed"
+    affiliation: "Yangzhou University"
+  - given-names: "Chaowei"
+    family-names: "Zhang"
+    affiliation: "Yangzhou University"
+  - given-names: "Khan"
+    family-names: "Hasanozzaman"
+    affiliation: "Yangzhou University"
+  - given-names: "Longwei"
+    family-names: "Wang"
+    affiliation: "University of South Dakota"
+  - given-names: "Lalarukh Haseeb Akhtar"
+    family-names: "Abdul Rehman"
+    affiliation: "Yangzhou University"
+  - given-names: "Yi"
+    family-names: "Yang"
+    affiliation: "Yangzhou University"
+preferred-citation:
+  type: conference-paper
+  title: "Training-Free Detection of LLM-Generated Text via Human-Reference Cross-Order Gain"
+  year: 2027
+  authors:
+    - given-names: "Usman"
+      family-names: "Ahmed"
+    - given-names: "Chaowei"
+      family-names: "Zhang"
+    - given-names: "Khan"
+      family-names: "Hasanozzaman"
+    - given-names: "Longwei"
+      family-names: "Wang"
+    - given-names: "Lalarukh Haseeb Akhtar"
+      family-names: "Abdul Rehman"
+    - given-names: "Yi"
+      family-names: "Yang"
+  conference:
+    name: "AAAI Conference on Artificial Intelligence"
